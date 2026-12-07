@@ -9,11 +9,11 @@ Entry for the make.fun bounty
 
 ## The forecast
 
-`main.ts` writes this text to `entry.txt` (786 characters):
+`main.ts` writes this text to `entry.txt` (788 characters):
 
-> Bitcoin trades near $47,000 on 7 December, after a weekend plunge to $40,833 — its lowest since January 2024 — and a sharp rebound to a $47,201 close on 6 December (+7%). It is down about 38% over 30 days, with 24-hour volume near $46 billion.
+> Bitcoin trades near $47,000 on 7 December, after a weekend plunge to $40,833 — its lowest since January 2024 — and a rebound to a $47,201 close on 6 December (+7%). Down about 38% over 30 days, with 24-hour volume near $46 billion.
 >
-> The selloff was driven by fears that AI advances could crack current encryption, triggering a flight to safer assets. Three drivers decide the year-end: whether that encryption scare fades or deepens, spot ETF flows — the swing factor — and thin holiday liquidity, plus a post-halving supply squeeze. The weekend washout flushed leverage, leaving a cleaner market.
+> The selloff was driven by fears that AI advances could crack current encryption, sparking a flight to safety. Three drivers decide the year-end: whether the encryption scare fades or deepens; spot ETF flows, the swing factor deciding whether the bounce holds; and thin holiday liquidity and a post-halving supply squeeze. The washout flushed leverage, leaving a cleaner market.
 >
 > Call: $50,000 on Christmas Day, range $44,000–$56,000, 55% confidence. Wrong if spot ETF outflows exceed $1 billion in a week or Bitcoin closes below $42,000 before Christmas.
 
